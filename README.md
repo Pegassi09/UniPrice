@@ -1,25 +1,19 @@
-O UniPrice é um site desenvolvido durante o Bootcamp 2025 com o objetivo de ajudar estudantes e interessados na UNIMAR a consultar valores de cursos, calcular descontos e explorar as oportunidades que a universidade oferece.
+# UniPrice
 
-✨ Funcionalidades
+Consulta e simulador de mensalidades da Universidade de Marília (UNIMAR). O projeto permanece estático, feito com HTML, CSS e JavaScript, e pode ser publicado diretamente na Vercel sem etapa de build ou dependências adicionais.
 
-Exibição dos cursos disponíveis na UNIMAR.
+## Estrutura
 
-Consulta de valores de mensalidades.
+- `index.html`: conteúdo e estrutura da página.
+- `style.css`: identidade visual, temas claro/escuro e comportamento responsivo.
+- `script.js`: pesquisa, filtros, seleção, simulador, comparação, navegação e formulário de contato.
+- `courses.js`: fonte central de cursos e valores em centavos inteiros.
+- `images/`: imagens existentes dos cursos e do hero.
 
-Cálculo de descontos de forma prática.
+## Atualização dos valores
 
-Modo claro e escuro ajustável pelo usuário.
+Confira a tabela vigente em [oficial.unimar.br/investimento](https://oficial.unimar.br/investimento/) e o catálogo em [oficial.unimar.br/cursos](https://oficial.unimar.br/cursos/). Atualize `referenceYear`, `updatedAt` e `courses` em `courses.js`. O campo `price` é em centavos (por exemplo, `105407` corresponde a R$ 1.054,07); use `null` quando a universidade não publicar o valor. Não reaproveite mensalidade de outro curso. A modalidade só deve ser preenchida quando confirmada no catálogo oficial.
 
-Formulário de contato direto com a universidade.
+## Contato
 
-🛠️ Tecnologias utilizadas
-
-HTML5
-
-CSS3 (responsivo + temas dinâmicos)
-
-JavaScript (interatividade)
-
-🎯 Objetivo
-
-Facilitar a vida de estudantes, responsáveis e futuros acadêmicos que desejam ter uma visão clara e rápida sobre os custos e descontos aplicáveis nos cursos da UNIMAR.
+O formulário abre o aplicativo de e-mail padrão com a mensagem endereçada a `falecom@unimar.br`. O envio depende da configuração de e-mail do dispositivo do usuário.
